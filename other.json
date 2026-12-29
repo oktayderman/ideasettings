@@ -1,0 +1,21 @@
+{
+  "console": {
+    "softWrap": true
+  },
+  "general": {
+    "openProjectIn": "tab"
+  },
+  "notifications": {
+    "groups": {
+      "run": {
+        "display": "none",
+        "log": true
+      }
+    }
+  },
+  "vcs": {
+    "confirmation": {
+      "onDelete": "silently"
+    }
+  }
+}
