@@ -11,7 +11,14 @@
         "display": "none",
         "log": true
       }
-    }
+    },
+    "muted": [
+      {
+        "id": "app.settingsSync",
+        "title": "Settings synced",
+        "verbatim": false
+      }
+    ]
   },
   "vcs": {
     "confirmation": {
