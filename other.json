@@ -17,6 +17,11 @@
         "id": "app.settingsSync",
         "title": "Settings synced",
         "verbatim": false
+      },
+      {
+        "id": "app.update",
+        "title": "OpenIDEA 0.1.63 is up to date",
+        "verbatim": false
       }
     ]
   },
