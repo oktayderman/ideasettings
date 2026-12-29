@@ -22,6 +22,11 @@
         "id": "app.update",
         "title": "OpenIDEA 0.1.63 is up to date",
         "verbatim": false
+      },
+      {
+        "id": "tools-install-java-analyzer",
+        "title": "java-analyzer installed",
+        "verbatim": false
       }
     ]
   },
