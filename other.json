@@ -29,6 +29,11 @@
         "verbatim": false
       },
       {
+        "id": "plugins:aritti.gitlab:Merge Requests",
+        "title": "Merge Requests",
+        "verbatim": true
+      },
+      {
         "id": "tools-install-java-analyzer",
         "title": "java-analyzer installed",
         "verbatim": false
