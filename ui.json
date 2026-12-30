@@ -1,1 +1,3 @@
-{}
+{
+  "openidea.vcs.diffOptions": "{\"mode\":\"split\",\"ignore\":\"whitespaceAndLines\",\"highlight\":\"words\",\"collapse\":false,\"syncScroll\":true,\"alignChanges\":false,\"softWrap\":false,\"showWhitespaces\":false,\"showLineNumbers\":true,\"showIndentGuides\":false,\"breadcrumbs\":\"hidden\",\"imageMode\":\"sideBySide\"}"
+}
